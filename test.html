@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>مشغل أغنية</title>
+</head>
+<link rel="stylesheet" href="css,form.css">
+<body>
+
+  <!-- مشغل الأغنية -->
+  <audio id="my-audio" controls>
+    <source src="ElGrandeToto - Comforter ft. Ayra Starr (Paroles).mp3" type="audio/mpeg">
+    متصفحك لا يدعم تشغيل الصوت
+  </audio>
+
+  <!-- أزرار التحكم -->
+  <!-- From Uiverse.io by m1her --> 
+<div class="radio-input">
+  <label class="label">
+    <div class="back-side"></div>
+    <input type="radio" id="value-1" name="value-radio" value="value-1" />
+    <span class="text">play</span>
+    <span class="bottom-line"></span>
+  </label>
+
+  <label class="label">
+    <div class="back-side"></div>
+    <input type="radio" id="value-2" name="value-radio" value="value-2" />
+    <span class="text">stop</span>
+    <span class="bottom-line"></span>
+  </label>
+
+  <label class="label">
+    <div class="back-side"></div>
+    <input type="radio" id="value-3" name="value-radio" value="value-3" />
+    <span class="text">again</span>
+    <span class="bottom-line"></span>
+  </label>
+</div>
+
+  <!-- كود التحكم بالصوت -->
+  <script>
+    const audio = document.getElementById("my-audio");
+
+    document.getElementById("value-1").addEventListener("change", () => {
+      audio.play();
+    });
+
+    document.getElementById("value-2").addEventListener("change", () => {
+      audio.pause();
+    });
+
+    document.getElementById("value-3").addEventListener("change", () => {
+      audio.currentTime = 0;
+      audio.play();
+    });
+  </script>
+
+</body>
+</html>
